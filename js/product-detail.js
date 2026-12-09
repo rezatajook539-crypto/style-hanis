@@ -67,6 +67,8 @@
   const mainWrap = el('div', 'detail-main-img');
   const mainImg = document.createElement('img');
   if (images.length) mainImg.src = images[0];
+  mainImg.decoding = 'async';
+  mainImg.fetchPriority = 'high';
   mainImg.alt = product.name;
   mainWrap.append(mainImg);
   gallery.append(mainWrap);
@@ -80,6 +82,8 @@
       const ti = document.createElement('img');
       ti.src = src;
       ti.alt = '';
+      ti.loading = 'lazy';
+      ti.decoding = 'async';
       b.append(ti);
       b.addEventListener('click', () => { mainImg.src = src; });
       thumbs.append(b);
