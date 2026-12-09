@@ -5,7 +5,7 @@ window.PRODUCTS = {
   'set1': {
     name: 'Cream Linen Set',
     price: 320,
-    images: ['../pic/set1.png'],
+    images: ['../pic/optimized/set1.webp'],
     description: 'A light cream shirt and wide-leg trousers with a soft pink scarf. A relaxed, breezy set for warm days.',
     details: [['Material', 'SAMPLE: linen blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Cream shirt', 'Cream wide-leg trousers', 'Pink scarf'],
@@ -20,7 +20,7 @@ window.PRODUCTS = {
   'set2': {
     name: 'Olive Top & Cream Trousers',
     price: 300,
-    images: ['../pic/set2.png'],
+    images: ['../pic/optimized/set2.webp'],
     description: 'An olive green top paired with cream trousers. A simple, earthy combination that works for daily wear.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Olive top', 'Cream trousers'],
@@ -35,7 +35,7 @@ window.PRODUCTS = {
   'set3': {
     name: 'Navy Drawstring Trousers',
     price: 190,
-    images: ['../pic/set3.png'],
+    images: ['../pic/optimized/set3.webp'],
     description: 'Wide-leg navy trousers with a drawstring waist. Light, comfortable and easy to style.',
     details: [['Material', 'SAMPLE: linen blend'], ['Fit', 'Wide leg'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Navy trousers'],
@@ -50,7 +50,7 @@ window.PRODUCTS = {
   'set4': {
     name: 'Black Textured Shirt',
     price: 230,
-    images: ['../pic/set4.png'],
+    images: ['../pic/optimized/set4.webp'],
     description: 'A loose black shirt with a subtle textured pattern and short wide sleeves. Easy to wear on its own or layered.',
     details: [['Material', 'SAMPLE: textured cotton blend'], ['Fit', 'Loose'], ['Care', 'SAMPLE: hand wash cold']],
     set: ['Black shirt'],
@@ -65,7 +65,7 @@ window.PRODUCTS = {
   'set5': {
     name: 'Black Wide-Leg Trousers',
     price: 195,
-    images: ['../pic/set5.png'],
+    images: ['../pic/optimized/set5.webp'],
     description: 'Black wide-leg trousers with an elastic waist. A clean, simple piece that goes with almost any top.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Wide leg'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black trousers'],
@@ -80,7 +80,7 @@ window.PRODUCTS = {
   'set6': {
     name: 'Navy Polo Top',
     price: 215,
-    images: ['../pic/set6.png'],
+    images: ['../pic/optimized/set6.webp'],
     description: 'A navy top with a light blue collar and cuffs and a small chest pocket. A neat, sporty-smart look.',
     details: [['Material', 'SAMPLE: cotton jersey'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Navy polo top'],
@@ -95,7 +95,7 @@ window.PRODUCTS = {
   'set7': {
     name: 'Cream Jacket & Beige Trousers',
     price: 340,
-    images: ['../pic/set7.png'],
+    images: ['../pic/optimized/set7.webp'],
     description: 'A light cream jacket worn with soft beige wide-leg trousers and a scarf. A calm, elegant set for mild days.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Cream jacket', 'Beige wide-leg trousers', 'Scarf'],
@@ -110,7 +110,7 @@ window.PRODUCTS = {
   'set8': {
     name: 'Long Black Coat',
     price: 520,
-    images: ['../pic/set8.png', '../pic/set15.png', '../pic/set16.png', '../pic/set17.png'],
+    images: ['../pic/optimized/set8.webp', '../pic/optimized/set15.webp', '../pic/optimized/set16.webp', '../pic/optimized/set17.webp'],
     description: 'A long black coat with a clean straight cut, styled with a black scarf and a chain bag. Simple, formal and warm.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Black long coat', 'Black scarf', 'Chain bag'],
@@ -125,7 +125,7 @@ window.PRODUCTS = {
   'fina-banner': {
     name: 'Linen Jacket & Skirt Set',
     price: 410,
-    images: ['../pic/fina-banner.png'],
+    images: ['../pic/optimized/fina-banner.webp'],
     description: 'A cream linen-look jacket with button front, worn with a long matching skirt, a tan belt and a knit hooded scarf. Finished with a small cream bucket bag.',
     details: [['Material', 'SAMPLE: linen blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Cream linen jacket', 'Cream long skirt', 'Tan belt', 'Knit hooded scarf', 'Cream bucket bag'],
@@ -140,7 +140,7 @@ window.PRODUCTS = {
   'set9': {
     name: 'Cream Jacket & Brown Trousers',
     price: 350,
-    images: ['../pic/set9.png'],
+    images: ['../pic/optimized/set9.webp'],
     description: 'A cream jacket with a soft neck scarf, paired with warm brown wide-leg trousers. A cozy, layered look.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Cream jacket', 'Neck scarf', 'Brown wide-leg trousers'],
@@ -155,7 +155,7 @@ window.PRODUCTS = {
   'set11': {
     name: 'Cream Jacket & Skirt Set',
     price: 400,
-    images: ['../pic/set11.png', '../pic/set12.png', '../pic/set13.png', '../pic/set14.png'],
+    images: ['../pic/optimized/set11.webp', '../pic/optimized/set12.webp', '../pic/optimized/set13.webp', '../pic/optimized/set14.webp'],
     description: 'A cream jacket with a soft fur-style scarf and a long wide cream skirt, finished with a small bag. A warm, elegant set.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Cream jacket', 'Fur-style scarf', 'Long cream skirt', 'Small bag'],
